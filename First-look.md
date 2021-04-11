@@ -334,7 +334,3 @@
         pip install flit
         cat pyproject.toml
         ```
-
-## Arborescence type
-
-A discuter collectivement
