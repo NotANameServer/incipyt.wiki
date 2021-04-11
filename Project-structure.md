@@ -10,7 +10,8 @@
   * `.gitignore`
   * `LICENSE.txt`
   * `README.md`
-  * `pyproject.toml`
+  * `pyproject.toml` *contains build (`[build-system]`) and tools config*
+  * `setup.cfg` *contains project-related data (`[metadata]`, `[options]`)*
   * package name
     * `__init__.py`
     * ... package content goes here ...
