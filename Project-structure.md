@@ -5,7 +5,7 @@
 [1]: https://packaging.python.org/tutorials/packaging-projects/
 [2]: https://github.com/pypa/sampleproject
 
-# Default project structure (*NOT including opt-ins*## )
+# Default project structure (*NOT including opt-ins*)
 * package name
   * `.gitignore`
   * `LICENSE.txt`
