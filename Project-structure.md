@@ -6,19 +6,20 @@
 [2]: https://github.com/pypa/sampleproject
 
 # Default project structure (*NOT including opt-ins*)
-* project name
+* project name/
   * `.gitignore`
   * `LICENSE.txt`
   * `README.md`
   * `pyproject.toml` *contains build (`[build-system]`) and tools config*
   * `setup.cfg` *contains project-related data (`[metadata]`, `[options]`)*
-  * package name
+  * package name/
     * `__init__.py`
     * ... package content goes here ...
-  * `tests`
+  * `tests/`
     * `__init__.py`
     * ... tests go here ...
-  * `docs` *depends if we provide a doc generation tool as opt-out*
+  * `venv/`
+  * `docs/` *depends if we provide a doc generation tool as opt-out*
     * ... documentation goes here ...
 
 ## Open questions
