@@ -6,7 +6,7 @@
 [2]: https://github.com/pypa/sampleproject
 
 # Default project structure (*NOT including opt-ins*)
-* package name
+* project name
   * `.gitignore`
   * `LICENSE.txt`
   * `README.md`
@@ -18,6 +18,8 @@
   * `tests`
     * `__init__.py`
     * ... tests go here ...
+  * `docs`
+    * ... documentation goes here ...
 
 ## Open questions
 
