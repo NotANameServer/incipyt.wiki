@@ -2,13 +2,13 @@ Because it is better to correctly support a few tools than badly supporting all 
 
 # Opt-out
 * VCS: `git`
-* Tests: `pytest`
+* Tests: `unittest`
 * Virtual environment: `venv`
 * Build: `setuptools`
 * Linter: `Pylint`, `pydocstyle`
 * Deploy: `Twine`
 
 # Opt-in
-* Tests: `unittest`
+* Tests: `pytest`
 * Docs: `Sphinx`
 * Linter: `black`, `flake8`
