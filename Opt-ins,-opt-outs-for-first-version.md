@@ -11,4 +11,5 @@ Because it is better to correctly support a few tools than badly supporting all 
 # Opt-in
 * Tests: `pytest`
 * Docs: `Sphinx`
-* Linter: `black`, `flake8`
+* Linter: `flake8`
+* Formatter: `black`
