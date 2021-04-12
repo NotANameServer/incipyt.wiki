@@ -18,7 +18,7 @@
   * `tests`
     * `__init__.py`
     * ... tests go here ...
-  * `docs`
+  * `docs` *depends if we provide a doc generation tool as opt-out*
     * ... documentation goes here ...
 
 ## Open questions
