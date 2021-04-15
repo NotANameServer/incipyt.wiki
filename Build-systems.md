@@ -92,6 +92,7 @@ name = test_package
 version = 0.0.1
 description = Description
 long_description = file: README.md
+long_description_content_type = text/markdown
 author_email = Tzu-Ping Chung <hi@pradyunsg.me>
 maintainer_email = Tzu-Ping Chung <hi@pradyunsg.me> 
 url = example.com
@@ -139,6 +140,7 @@ Classifier: Classifier: Programming Language :: Python :: 3.8
 Classifier: Classifier: Programming Language :: Python :: 3.9
 Classifier: Classifier: Programming Language :: Python :: 3.10
 Requires-Python: >=3.6
+Description-Content-Type: text/markdown
 
 Content of README.md
 ```
