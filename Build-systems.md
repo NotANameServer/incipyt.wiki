@@ -184,7 +184,6 @@ url = example.com
 project_urls =
     Documentation = readthedocs.org
     Repository = github.com
-license = GPL-3.0-only
 classifiers =
     Development Status :: 1 - Planning
     Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
@@ -218,7 +217,7 @@ Summary: Description
 Home-page: example.com
 Author-email: Tzu-Ping Chung <hi@pradyunsg.me>
 Maintainer-email: Tzu-Ping Chung <hi@pradyunsg.me>
-License: GPL-3.0-only
+License: UNKNOWN
 Project-URL: Documentation, readthedocs.org
 Project-URL: Repository, github.com
 Platform: UNKNOWN
@@ -262,10 +261,11 @@ maintainers = [
 homepage = "example.com"
 documentation = "readthedocs.org"
 repository = "github.com"
-license = "GPL-3.0-only"
 classifiers = [
   "Development Status :: 1 - Planning",
+  "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
   "Programming Language :: Python",
+  "Classifier: Programming Language :: Python :: 3.10"
 ]
 
 [tool.poetry.dependencies]
@@ -286,7 +286,7 @@ Name: test-package
 Version: 0.0.1
 Summary: Description
 Home-page: example.com
-License: GPL-3.0-only
+License: UNKNOWN
 Author: Tzu-Ping Chung
 Author-email: hi@pradyunsg.me
 Maintainer: Tzu-Ping Chung
