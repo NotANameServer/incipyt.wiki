@@ -33,7 +33,6 @@ dependencies = [
   "httpx"
 ]
 requires-python = ">=3.6"
-license = {file = "LICENSE"}
 classifiers = [
   "Development Status :: 1 - Planning",
   "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
