@@ -83,6 +83,7 @@ Project-URL: repository, github.com
 Provides-Extra: dev
 
 Content of README.md
+cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
 ```
 
 ## PDM
@@ -155,6 +156,7 @@ Project-URL: repository, github.com
 Description-Content-Type: text/markdown
 
 Content of README.md
+cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
 ```
 
 
@@ -237,6 +239,7 @@ Provides-Extra: dev
 Requires-Dist: pytest ; extra == 'dev'
 
 Content of README.md
+cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
 ```
 
 ## Poetry
@@ -308,4 +311,5 @@ Project-URL: Repository, github.com
 Description-Content-Type: text/markdown
 
 Content of README.md
+cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
 ```
