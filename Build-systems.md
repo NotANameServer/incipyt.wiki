@@ -213,11 +213,14 @@ dependencies = [
   "httpx"
 ]
 requires-python = ">=3.6"
-dynamic = ["classifiers"]
 classifiers = [
   "Development Status :: 1 - Planning",
   "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
+  "Programming Language :: Python :: 3.6",
+  "Programming Language :: Python :: 3.7",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10"
 ]
 
@@ -246,11 +249,11 @@ ${CLASSIFIER_LICENSE}
 Classifier: Development Status :: 1 - Planning
 Classifier: Programming Language :: Python
 Classifier: Programming Language :: Python :: 3
-Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.6
 Classifier: Programming Language :: Python :: 3.7
 Classifier: Programming Language :: Python :: 3.8
 Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
 Requires-Dist: httpx
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"
@@ -261,6 +264,12 @@ Description-Content-Type: text/markdown
 
 cat ${PROJECT_ROOT}/README.md
 cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
+```
+
+### Developer mode (with flit)
+```bash
+pip install flit
+flit install --pth-file
 ```
 
 ## Poetry
