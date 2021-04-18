@@ -310,6 +310,7 @@ Classifier: Programming Language :: Python :: 3.8
 Classifier: Programming Language :: Python :: 3.9
 Provides-Extra: dev
 Requires-Dist: httpx
+# MISSING! Requires-Dist: pytest ; extra == "dev"
 Project-URL: Documentation, ${DOCUMENTATION_URL}
 Project-URL: Repository, ${REPOSITORY_URL}
 Description-Content-Type: text/markdown
