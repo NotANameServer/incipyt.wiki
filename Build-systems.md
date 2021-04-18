@@ -100,7 +100,7 @@ name = "${PACKAGE_NAME}"
 version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
-# Support multiple authors/maintainers
+# SUPPORT multiple authors/maintainers
 authors = [
   {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"},
 ]
@@ -114,7 +114,7 @@ requires-python = ">=3.6"
 dynamic = ["classifiers"]
 classifiers = [
   "Development Status :: 1 - Planning",
-  "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
   "Classifier: Programming Language :: Python :: 3.10"
 ]
@@ -182,7 +182,7 @@ version = ${PACKAGE_VERSION}
 description = ${SUMMARY_DESCRIPTION}
 long_description = file: README.md
 long_description_content_type = text/markdown
-# Support multiple authors/maintainers
+# SUPPORT multiple authors/maintainers
 author_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 maintainer_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}> 
 url = ${HOMEPAGE_URL}
@@ -191,7 +191,7 @@ project_urls =
     Repository = ${REPOSITORY_URL}
 classifiers =
     Development Status :: 1 - Planning
-    Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+    ${CLASSIFIER_LICENSE}
     Programming Language :: Python
     Classifier: Programming Language :: Python :: 3
     Classifier: Programming Language :: Python :: 3.6
@@ -270,7 +270,7 @@ documentation = "${DOCUMENTATION_URL}"
 repository = "${REPOSITORY_URL}"
 classifiers = [
   "Development Status :: 1 - Planning",
-  "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
   "Classifier: Programming Language :: Python :: 3.10"
 ]
@@ -301,7 +301,7 @@ Maintainer-email: ${AUTHOR_EMAIL}
 Requires-Python: >=3.6
 Classifier: Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
-Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
 Classifier: Programming Language :: Python :: 3
 Classifier: Programming Language :: Python :: 3.6
