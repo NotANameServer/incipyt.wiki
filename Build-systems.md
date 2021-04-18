@@ -24,6 +24,7 @@ version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
 # Do NOT support multiple authors/maintainers
+# Only the FIRST one is used
 authors = [
   {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"}
 ]
@@ -259,6 +260,7 @@ version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
 # Do NOT support multiple authors/maintainers
+# Only the FIRST one is used
 authors = [
   "${AUTHOR_NAME} <${AUTHOR_EMAIL}>"
 ]
