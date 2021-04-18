@@ -1,7 +1,3 @@
-# `pip init`
-
-###### tags: `NaN` `python`
-
 #### Quasi-standard *de facto* tools
 
 * Virtual environment
