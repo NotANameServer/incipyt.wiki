@@ -23,6 +23,7 @@ name = "${PACKAGE_NAME}"
 version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
+# Do NOT support multiple authors/maintainers
 authors = [
   {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"}
 ]
@@ -99,6 +100,7 @@ name = "${PACKAGE_NAME}"
 version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
+# Support multiple authors/maintainers
 authors = [
   {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"},
 ]
@@ -180,6 +182,7 @@ version = ${PACKAGE_VERSION}
 description = ${SUMMARY_DESCRIPTION}
 long_description = file: README.md
 long_description_content_type = text/markdown
+# Support multiple authors/maintainers
 author_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 maintainer_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}> 
 url = ${HOMEPAGE_URL}
@@ -255,6 +258,7 @@ name = "${PACKAGE_NAME}"
 version = "${PACKAGE_VERSION}"
 description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
+# Do NOT support multiple authors/maintainers
 authors = [
   "${AUTHOR_NAME} <${AUTHOR_EMAIL}>"
 ]
