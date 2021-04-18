@@ -39,12 +39,12 @@ classifiers = [
   "Development Status :: 1 - Planning",
   "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
-  "Classifier: Programming Language :: Python :: 3",
-  "Classifier: Programming Language :: Python :: 3.6",
-  "Classifier: Programming Language :: Python :: 3.7",
-  "Classifier: Programming Language :: Python :: 3.8",
-  "Classifier: Programming Language :: Python :: 3.9",
-  "Classifier: Programming Language :: Python :: 3.10"
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.6",
+  "Programming Language :: Python :: 3.7",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10"
 ]
 
 [project.urls]
@@ -71,12 +71,12 @@ Description-Content-Type: text/markdown
 Classifier: Development Status :: 1 - Planning
 ${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
-Classifier: Classifier: Programming Language :: Python :: 3
-Classifier: Classifier: Programming Language :: Python :: 3.6
-Classifier: Classifier: Programming Language :: Python :: 3.7
-Classifier: Classifier: Programming Language :: Python :: 3.8
-Classifier: Classifier: Programming Language :: Python :: 3.9
-Classifier: Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
 Requires-Dist: httpx
 Requires-Dist: pytest ; extra == "dev"
 Project-URL: documentation, ${DOCUMENTATION_URL}
@@ -117,7 +117,7 @@ classifiers = [
   "Development Status :: 1 - Planning",
   "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
-  "Classifier: Programming Language :: Python :: 3.10"
+  "Programming Language :: Python :: 3.10"
 ]
 
 [project.urls]
@@ -142,7 +142,7 @@ Author-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Maintainer-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Requires-Python: >=3.6
 ${CLASSIFIER_LICENSE}
-Classifier: Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
 Classifier: Programming Language :: Python
 Classifier: Programming Language :: Python :: 3
@@ -194,12 +194,12 @@ classifiers =
     Development Status :: 1 - Planning
     ${CLASSIFIER_LICENSE}
     Programming Language :: Python
-    Classifier: Programming Language :: Python :: 3
-    Classifier: Programming Language :: Python :: 3.6
-    Classifier: Programming Language :: Python :: 3.7
-    Classifier: Programming Language :: Python :: 3.8
-    Classifier: Programming Language :: Python :: 3.9
-    Classifier: Programming Language :: Python :: 3.10
+    Programming Language :: Python :: 3
+    Programming Language :: Python :: 3.6
+    Programming Language :: Python :: 3.7
+    Programming Language :: Python :: 3.8
+    Programming Language :: Python :: 3.9
+    Programming Language :: Python :: 3.10
 
 [options]
 packages = ${PACKAGE_NAME}
@@ -230,12 +230,12 @@ Platform: UNKNOWN
 Classifier: Development Status :: 1 - Planning
 ${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
-Classifier: Classifier: Programming Language :: Python :: 3
-Classifier: Classifier: Programming Language :: Python :: 3.6
-Classifier: Classifier: Programming Language :: Python :: 3.7
-Classifier: Classifier: Programming Language :: Python :: 3.8
-Classifier: Classifier: Programming Language :: Python :: 3.9
-Classifier: Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
 Requires-Python: >=3.6
 Description-Content-Type: text/markdown
 Requires-Dist: httpx
@@ -274,7 +274,7 @@ classifiers = [
   "Development Status :: 1 - Planning",
   "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
-  "Classifier: Programming Language :: Python :: 3.10"
+  "Programming Language :: Python :: 3.10"
 ]
 
 [tool.poetry.dependencies]
@@ -301,7 +301,7 @@ Author-email: ${AUTHOR_EMAIL}
 Maintainer: ${AUTHOR_NAME}
 Maintainer-email: ${AUTHOR_EMAIL}
 Requires-Python: >=3.6
-Classifier: Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
 ${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
