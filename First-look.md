@@ -2,25 +2,7 @@
 
 ###### tags: `NaN` `python`
 
-## Useful Links
-
-#### PEP
-
-* [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
-* [PEP 257 -- Docstring Conventions](https://www.python.org/dev/peps/pep-0257/)
-* [PEP 301 -- Package Index and Metadata for Distutils](https://www.python.org/dev/peps/pep-0301/)
-* [PEP 405 -- Python Virtual Environments](https://www.python.org/dev/peps/pep-0405/)
-* [PEP 440 -- Version Identification and Dependency Specification](https://www.python.org/dev/peps/pep-0440/)
-* [PEP 484 -- Type Hints](https://www.python.org/dev/peps/pep-0484/)
-* [PEP 503 -- Simple Repository API](https://www.python.org/dev/peps/pep-0503/)
-* [PEP 508 -- Dependency specification for Python Software Packages](https://www.python.org/dev/peps/pep-0508/)
-* [PEP 517 -- A build-system independent format for source trees](https://www.python.org/dev/peps/pep-0517/)
-* [PEP 518 -- Specifying Minimum Build System Requirements for Python Projects](https://www.python.org/dev/peps/pep-0518/)
-* [PEP 566 -- Metadata for Python Software Packages 2.1](https://www.python.org/dev/peps/pep-0566/)
-* [PEP 582 -- Python local packages directory](https://www.python.org/dev/peps/pep-0582/)
-* [PEP 621 -- Storing project metadata in pyproject.toml](https://www.python.org/dev/peps/pep-0621/)
-
-#### Outils quasi-standards *de facto*
+#### Quasi-standard *de facto* tools
 
 * Virtual environment
     * [venv](https://docs.python.org/3/tutorial/venv.html)
