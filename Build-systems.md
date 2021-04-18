@@ -149,7 +149,7 @@ dev = pytest
 ```bash
 pip install --editable
 ```
-REQUIRES setup.py
+REQUIRE setup.py
 ```python
 import setuptools
 
