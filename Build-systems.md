@@ -134,7 +134,7 @@ dev = [
 ### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
-Name: ${PACKAGE_NAME}
+Name: ${PROJECT_NAME}
 Version: ${PACKAGE_VERSION}
 Summary: ${SUMMARY_DESCRIPTION}
 License: UNKNOWN
@@ -178,7 +178,7 @@ build-backend = "setuptools.build_meta"
 ### setup.cfg
 ```cfg
 [metadata]
-name = ${PACKAGE_NAME}
+name = ${PROJECT_NAME}
 version = ${PACKAGE_VERSION}
 description = ${SUMMARY_DESCRIPTION}
 long_description = file: README.md
@@ -217,7 +217,7 @@ dev = pytest
 ### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
-Name: test-package
+Name: ${PROJECT_NAME}
 Version: ${PACKAGE_VERSION}
 Summary: ${SUMMARY_DESCRIPTION}
 Home-page: ${HOMEPAGE_URL}
@@ -291,7 +291,7 @@ dev = [
 ### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
-Name: test-package
+Name: ${PROJECT_NAME}
 Version: ${PACKAGE_VERSION}
 Summary: ${SUMMARY_DESCRIPTION}
 Home-page: ${HOMEPAGE_URL}
