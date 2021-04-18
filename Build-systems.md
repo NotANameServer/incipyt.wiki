@@ -142,10 +142,10 @@ Author-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Maintainer-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Requires-Python: >=3.6
 ${CLASSIFIER_LICENSE}
-Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
 Classifier: Programming Language :: Python
 Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.6
 Classifier: Programming Language :: Python :: 3.7
 Classifier: Programming Language :: Python :: 3.8
@@ -301,11 +301,11 @@ Author-email: ${AUTHOR_EMAIL}
 Maintainer: ${AUTHOR_NAME}
 Maintainer-email: ${AUTHOR_EMAIL}
 Requires-Python: >=3.6
-Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
 ${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
 Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.6
 Classifier: Programming Language :: Python :: 3.7
 Classifier: Programming Language :: Python :: 3.8
