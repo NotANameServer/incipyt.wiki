@@ -7,7 +7,7 @@ python -m venv .env
 source .env/bin/activate
 python -m pip install --upgrade pip build
 python -m build
-python -m pip install --force-reinstall dist/test_package-0.0.1-py3-none-any.whl
+python -m pip install --force-reinstall dist/${PACKAGE_NAME}-${PACKAGE_VERSION}-py3-none-any.whl
 ```
 
 ## Flit
@@ -19,15 +19,15 @@ requires = ["flit_core"]
 build-backend = "flit_core.buildapi"
 
 [project]
-name = "test_package"
-version = "0.0.1"
-description = "Description"
+name = "${PACKAGE_NAME}"
+version = "${PACKAGE_VERSION}"
+description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
 authors = [
-  {name = "Tzu-Ping Chung", email = "hi@pradyunsg.me"}
+  {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"}
 ]
 maintainers = [
-  {name = "Tzu-Ping Chung", email = "hi@pradyunsg.me"}
+  {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"}
 ]
 dependencies = [
   "httpx"
@@ -35,7 +35,7 @@ dependencies = [
 requires-python = ">=3.6"
 classifiers = [
   "Development Status :: 1 - Planning",
-  "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "${CLASSIFIER_LICENSE}",
   "Programming Language :: Python",
   "Classifier: Programming Language :: Python :: 3",
   "Classifier: Programming Language :: Python :: 3.6",
@@ -46,9 +46,9 @@ classifiers = [
 ]
 
 [project.urls]
-homepage = "example.com"
-documentation = "readthedocs.org"
-repository = "github.com"
+homepage = "${HOMEPAGE_URL}"
+documentation = "${DOCUMENTATION_URL}"
+repository = "${REPOSITORY_URL}"
 
 [project.optional-dependencies]
 dev = [
@@ -56,18 +56,18 @@ dev = [
 ]
 ```
 
-### Resulting test_package-0.0.1.dist-info/METADATA
+### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
-Name: test_package
-Version: 0.0.1
-Summary: Description
-Author-email: Tzu-Ping Chung <hi@pradyunsg.me>
-Maintainer-email: Tzu-Ping Chung <hi@pradyunsg.me>
+Name: ${PACKAGE_NAME}
+Version: ${PACKAGE_VERSION}
+Summary: ${SUMMARY_DESCRIPTION}
+Author-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
+Maintainer-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Requires-Python: >=3.6
 Description-Content-Type: text/markdown
 Classifier: Development Status :: 1 - Planning
-Classifier: Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
 Classifier: Classifier: Programming Language :: Python :: 3
 Classifier: Classifier: Programming Language :: Python :: 3.6
@@ -77,13 +77,13 @@ Classifier: Classifier: Programming Language :: Python :: 3.9
 Classifier: Classifier: Programming Language :: Python :: 3.10
 Requires-Dist: httpx
 Requires-Dist: pytest ; extra == "dev"
-Project-URL: documentation, readthedocs.org
-Project-URL: homepage, example.com
-Project-URL: repository, github.com
+Project-URL: documentation, ${DOCUMENTATION_URL}
+Project-URL: homepage, ${HOMEPAGE_URL}
+Project-URL: repository, ${REPOSITORY_URL}
 Provides-Extra: dev
 
-Content of README.md
-cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
+cat ${PROJECT_ROOT}/README.md
+cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ```
 
 ## PDM
@@ -95,15 +95,15 @@ requires = ["pdm-pep517"]
 build-backend = "pdm.pep517.api"
 
 [project]
-name = "test_package"
-version = "0.0.1"
-description = "Description"
+name = "${PACKAGE_NAME}"
+version = "${PACKAGE_VERSION}"
+description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
 authors = [
-  {name = "Tzu-Ping Chung", email = "hi@pradyunsg.me"},
+  {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"},
 ]
 maintainers = [
-  {name = "Tzu-Ping Chung", email = "hi@pradyunsg.me"}
+  {name = "${AUTHOR_NAME}", email = "${AUTHOR_EMAIL}"}
 ]
 dependencies = [
   "httpx"
@@ -118,9 +118,9 @@ classifiers = [
 ]
 
 [project.urls]
-homepage = "example.com"
-documentation = "readthedocs.org"
-repository = "github.com"
+homepage = "${HOMEPAGE_URL}"
+documentation = "${DOCUMENTATION_URL}"
+repository = "${REPOSITORY_URL}"
 
 [project.optional-dependencies]
 dev = [
@@ -128,17 +128,17 @@ dev = [
 ]
 ```
 
-### Resulting test_package-0.0.1.dist-info/METADATA
+### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
-Name: test_package
-Version: 0.0.1
-Summary: Description
+Name: ${PACKAGE_NAME}
+Version: ${PACKAGE_VERSION}
+Summary: ${SUMMARY_DESCRIPTION}
 License: UNKNOWN
-Author-email: Tzu-Ping Chung <hi@pradyunsg.me>
-Maintainer-email: Tzu-Ping Chung <hi@pradyunsg.me>
+Author-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
+Maintainer-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 Requires-Python: >=3.6
-Classifier: Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+${CLASSIFIER_LICENSE}
 Classifier: Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
 Classifier: Programming Language :: Python
@@ -150,13 +150,13 @@ Classifier: Programming Language :: Python :: 3.9
 Requires-Dist: httpx
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"
-Project-URL: documentation, readthedocs.org
-Project-URL: homepage, example.com
-Project-URL: repository, github.com
+Project-URL: documentation, ${DOCUMENTATION_URL}
+Project-URL: homepage, ${HOMEPAGE_URL}
+Project-URL: repository, ${REPOSITORY_URL}
 Description-Content-Type: text/markdown
 
-Content of README.md
-cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
+cat ${PROJECT_ROOT}/README.md
+cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ```
 
 
@@ -175,17 +175,17 @@ build-backend = "setuptools.build_meta"
 ### setup.cfg
 ```cfg
 [metadata]
-name = test_package
-version = 0.0.1
-description = Description
+name = ${PACKAGE_NAME}
+version = ${PACKAGE_VERSION}
+description = ${SUMMARY_DESCRIPTION}
 long_description = file: README.md
 long_description_content_type = text/markdown
-author_email = Tzu-Ping Chung <hi@pradyunsg.me>
-maintainer_email = Tzu-Ping Chung <hi@pradyunsg.me> 
-url = example.com
+author_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
+maintainer_email = ${AUTHOR_NAME} <${AUTHOR_EMAIL}> 
+url = ${HOMEPAGE_URL}
 project_urls =
-    Documentation = readthedocs.org
-    Repository = github.com
+    Documentation = ${DOCUMENTATION_URL}
+    Repository = ${REPOSITORY_URL}
 classifiers =
     Development Status :: 1 - Planning
     Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
@@ -198,7 +198,7 @@ classifiers =
     Classifier: Programming Language :: Python :: 3.10
 
 [options]
-packages = test_package
+packages = ${PACKAGE_NAME}
 python_requires = >=3.6
 install_requires =
     httpx
@@ -210,21 +210,21 @@ install_requires =
 dev = pytest
 ```
 
-### Resulting test_package-0.0.1.dist-info/METADATA
+### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
 Name: test-package
-Version: 0.0.1
-Summary: Description
-Home-page: example.com
-Author-email: Tzu-Ping Chung <hi@pradyunsg.me>
-Maintainer-email: Tzu-Ping Chung <hi@pradyunsg.me>
+Version: ${PACKAGE_VERSION}
+Summary: ${SUMMARY_DESCRIPTION}
+Home-page: ${HOMEPAGE_URL}
+Author-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
+Maintainer-email: ${AUTHOR_NAME} <${AUTHOR_EMAIL}>
 License: UNKNOWN
-Project-URL: Documentation, readthedocs.org
-Project-URL: Repository, github.com
+Project-URL: Documentation, ${DOCUMENTATION_URL}
+Project-URL: Repository, ${REPOSITORY_URL}
 Platform: UNKNOWN
 Classifier: Development Status :: 1 - Planning
-Classifier: Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)
+${CLASSIFIER_LICENSE}
 Classifier: Programming Language :: Python
 Classifier: Classifier: Programming Language :: Python :: 3
 Classifier: Classifier: Programming Language :: Python :: 3.6
@@ -238,8 +238,8 @@ Requires-Dist: httpx
 Provides-Extra: dev
 Requires-Dist: pytest ; extra == 'dev'
 
-Content of README.md
-cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
+cat ${PROJECT_ROOT}/README.md
+cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ```
 
 ## Poetry
@@ -251,19 +251,19 @@ requires = ["poetry_core"]
 build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
-name = "test_package"
-version = "0.0.1"
-description = "Description"
+name = "${PACKAGE_NAME}"
+version = "${PACKAGE_VERSION}"
+description = "${SUMMARY_DESCRIPTION}"
 readme = "README.md"
 authors = [
-  "Tzu-Ping Chung <hi@pradyunsg.me>"
+  "${AUTHOR_NAME} <${AUTHOR_EMAIL}>"
 ]
 maintainers = [
-  "Tzu-Ping Chung <hi@pradyunsg.me>"
+  "${AUTHOR_NAME} <${AUTHOR_EMAIL}>"
 ]
-homepage = "example.com"
-documentation = "readthedocs.org"
-repository = "github.com"
+homepage = "${HOMEPAGE_URL}"
+documentation = "${DOCUMENTATION_URL}"
+repository = "${REPOSITORY_URL}"
 classifiers = [
   "Development Status :: 1 - Planning",
   "Classifier: License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
@@ -282,18 +282,18 @@ dev = [
 
 ```
 
-### Resulting test_package-0.0.1.dist-info/METADATA
+### Resulting ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/METADATA
 ```
 Metadata-Version: 2.1
 Name: test-package
-Version: 0.0.1
-Summary: Description
-Home-page: example.com
+Version: ${PACKAGE_VERSION}
+Summary: ${SUMMARY_DESCRIPTION}
+Home-page: ${HOMEPAGE_URL}
 License: UNKNOWN
-Author: Tzu-Ping Chung
-Author-email: hi@pradyunsg.me
-Maintainer: Tzu-Ping Chung
-Maintainer-email: hi@pradyunsg.me
+Author: ${AUTHOR_NAME}
+Author-email: ${AUTHOR_EMAIL}
+Maintainer: ${AUTHOR_NAME}
+Maintainer-email: ${AUTHOR_EMAIL}
 Requires-Python: >=3.6
 Classifier: Classifier: Programming Language :: Python :: 3.10
 Classifier: Development Status :: 1 - Planning
@@ -306,10 +306,10 @@ Classifier: Programming Language :: Python :: 3.8
 Classifier: Programming Language :: Python :: 3.9
 Provides-Extra: dev
 Requires-Dist: httpx
-Project-URL: Documentation, readthedocs.org
-Project-URL: Repository, github.com
+Project-URL: Documentation, ${DOCUMENTATION_URL}
+Project-URL: Repository, ${REPOSITORY_URL}
 Description-Content-Type: text/markdown
 
-Content of README.md
-cp ${PROJECT_ROOT}/LICENSE test_package-0.0.1.dist-info/LICENSE
+cat ${PROJECT_ROOT}/README.md
+cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ```
