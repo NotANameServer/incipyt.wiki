@@ -91,7 +91,7 @@ cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ### Developer mode
 ```bash
 pip install flit
-flit install --pth-file
+python -m flit install --pth-file
 ```
 
 ## Setuptools
