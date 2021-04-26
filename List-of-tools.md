@@ -29,6 +29,7 @@
     * [FlakeHell](https://flakehell.readthedocs.io/index.html)
     * [Pyflakes](https://github.com/pycqa/pyflakes)
     * [Pylint](https://www.pylint.org/)
+    * [Bandit](https://bandit.readthedocs.io/en/latest/)
     * [pycodestyle](https://pycodestyle.pycqa.org/en/latest/)
     * [mypy](http://www.mypy-lang.org/)
     * [pytype](https://github.com/google/pytype)
@@ -157,6 +158,7 @@
         ```shell
         pip install jedi
         ```
+        * [Bandit](https://bandit.readthedocs.io/en/latest/)
     * Type analyseur
         * [mypy](http://www.mypy-lang.org/)
         ```shell
