@@ -346,3 +346,9 @@ Description-Content-Type: text/markdown
 cat ${PROJECT_ROOT}/README.md
 cp ${PROJECT_ROOT}/LICENSE ${PACKAGE_NAME}-${PACKAGE_VERSION}.dist-info/LICENSE
 ```
+
+### Developer mode
+```bash
+poetry env use ${version}
+poetry install
+```
