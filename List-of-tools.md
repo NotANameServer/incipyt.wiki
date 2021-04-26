@@ -31,6 +31,7 @@
     * [Pylint](https://www.pylint.org/)
     * [pycodestyle](https://pycodestyle.pycqa.org/en/latest/)
     * [mypy](http://www.mypy-lang.org/)
+    * [pytype](https://github.com/google/pytype)
     * [Jedi](https://jedi.readthedocs.io/en/latest/index.html)
 * Shell and Notebook
     * [IPython](https://ipython.readthedocs.io/en/stable/)
@@ -164,6 +165,7 @@
         cat .mypy.ini
         cat setup.cfg
         ```
+        * [pytype](https://github.com/google/pytype)
 * Tests:
     * Unitaires et cas d'usage
         * [unittest — Unit testing framework](https://docs.python.org/3/library/unittest.html)
