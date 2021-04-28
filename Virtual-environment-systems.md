@@ -5,6 +5,8 @@
 ```bash
 python -m venv ${ENV_NAME}
 source .${ENV_NAME}/bin/activate
+
+pip install black
 ```
 
 ## flit
@@ -26,13 +28,16 @@ name = "pypi"
 ```bash
 pipenv --python ${VERSION}
 pipenv install
+
+pipenv add --dev black
 ```
-REQUIRES pyproject.toml
 
 ## poetry
 
 ```bash
 poetry env use ${VERSION}
 poetry install
+
+poetry add black
 ```
 REQUIRES pyproject.toml
