@@ -34,6 +34,7 @@
     * [mypy](http://www.mypy-lang.org/)
     * [pytype](https://github.com/google/pytype)
     * [Jedi](https://jedi.readthedocs.io/en/latest/index.html)
+    * [Pyre](https://pyre-check.org/)
 * Shell and Notebook
     * [IPython](https://ipython.readthedocs.io/en/stable/)
     * [Project Jupyter](https://jupyter.org/)
@@ -159,6 +160,7 @@
         pip install jedi
         ```
         * [Bandit](https://bandit.readthedocs.io/en/latest/)
+        * [Pyre](https://pyre-check.org/)
     * Type analyseur
         * [mypy](http://www.mypy-lang.org/)
         ```shell
