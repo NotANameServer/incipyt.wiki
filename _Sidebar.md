@@ -1,8 +1,8 @@
 # [[Home]]
 * [[Project structure]]
-    
-## Internals
 * [[Opt ins, opt outs]]
+
+## Internals
 * [[Developper instructions]]
 * [[Enabled linter codes for incipyt]]
 
