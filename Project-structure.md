@@ -7,13 +7,17 @@
 
 # Default project structure (*NOT including opt-ins*)
 * project name/
+  * `.git/`
   * `.gitignore`
   * `LICENSE.txt`
   * `README.md`
   * `pyproject.toml` *contains build (`[build-system]`) and tools config*
   * `setup.cfg` *contains project-related data (`[metadata]`, `[options]`)*
+  * `setup.py` *contains `setuptools.setup()` for editable installs*
   * package name/
     * `__init__.py`
+    * `assets/`
+      * ... non-code files go here ... 
     * ... package content goes here ...
   * `tests/`
     * `__init__.py`
@@ -21,10 +25,3 @@
   * `venv/`
   * `docs/` *depends if we provide a doc generation tool as opt-out*
     * ... documentation goes here ...
-
-## Open questions
-
-* No `setup.py`?
-* What should we do about `setup.cfg`?
-* How to include license file in wheels?
-* Where do data files (eg. images) lie? How to include them?
