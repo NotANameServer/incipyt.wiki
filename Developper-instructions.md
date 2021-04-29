@@ -16,7 +16,6 @@ python -m flit install --pth-file --deps develop
 ```bash
 pre-commit install --install-hooks --overwrite
 ```
-IMPORTANT: Run `git commit` from the virtual environment.
 You can test pre-commit with `pre-commit run --all-files`
 
 ### Run formatter and linter on all project files
