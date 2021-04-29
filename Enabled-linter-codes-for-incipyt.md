@@ -1,3 +1,5 @@
+## Enable
+
 - S101 | assert used
 - S102 | exec used
 - S103 | set bad file permissions
@@ -245,7 +247,6 @@
 - E306 | expected %s blank line before a nested definition, found 0
 - E401 | multiple imports on one line
 - E402 | module level import not at top of file
-- E501 | line too long (%d > %d characters)
 - E502 | the backslash is redundant between brackets
 - E701 | multiple statements on one line (colon)
 - E702 | multiple statements on one line (semicolon)
@@ -266,7 +267,6 @@
 - W292 | no newline at end of file
 - W293 | blank line contains whitespace
 - W391 | blank line at end of file
-- W503 | line break before binary operator
 - W504 | line break after binary operator
 - W505 | doc line too long (%d > %d characters)
 - W601 | .has_key() is deprecated, use 'in'
@@ -323,3 +323,8 @@
 - F831 | duplicate argument %r in function definition
 - F841 | local variable %r is assigned to but never used
 - F901 | 'raise NotImplemented' should be 'raise NotImplementedError'
+
+## Disable
+
+- E501 | line too long (%d > %d characters)
+- W503 | line break before binary operator
