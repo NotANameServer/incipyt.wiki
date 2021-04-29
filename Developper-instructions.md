@@ -40,3 +40,27 @@ python -m flakehell lint incipyt
     "python.terminal.activateEnvInCurrentTerminal": true,
 }
 ```
+
+### Commit your changes using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+```git commit <EOF
+feat: project initialization
+
+We decided to use pep517 pyproject.toml with flit, we decided to use
+pre-commit to automate linting and stuff.
+
+We decided to use flit over setuptools, poetry and pdm because it is
+mostly pep517 and pep621 compatible (unless setuptools) and it just does
+the job of building and publishing the package (unless poetry and pdm).
+
+We decided to use pre-commit with a large range of linters to ease the
+development between contributors. Among the "stuff" we enabled are: file
+sanitizers (line endind, useless whitespaces, line line at end of file),
+file checker (python, toml, yaml), linter and formatter (python) and
+some security watchdogs (don't commit those private keys!).
+
+We decided to use pytest over unittest, we just want to give that
+framework a try. We decided to use the boring sphinx because nothing
+else seems funny enough to us.
+
+Closes #3
+```
