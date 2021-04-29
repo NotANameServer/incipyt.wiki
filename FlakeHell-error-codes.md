@@ -1,7 +1,7 @@
-Enabled linter codes for incipyt
+# Enabled linter codes for incipyt
 
-S101 | assert used
-S102 | exec used
+- S101 | assert used
+- S102 | exec used
 S103 | set bad file permissions
 S104 | hardcoded bind all interfaces
 S105 | hardcoded password string
