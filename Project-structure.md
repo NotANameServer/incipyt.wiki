@@ -1,10 +1,3 @@
-# Refs
-* [Few infos from the PyPA][1]
-* More importantly, [its exemple project][2]
-
-[1]: https://packaging.python.org/tutorials/packaging-projects/
-[2]: https://github.com/pypa/sampleproject
-
 # Default project structure (*NOT including opt-ins*)
 * project name/
   * `.git/`
@@ -25,3 +18,10 @@
   * `venv/`
   * `docs/` *depends if we provide a doc generation tool as opt-out*
     * ... documentation goes here ...
+
+# Refs
+* [Few infos from the PyPA][1]
+* More importantly, [its exemple project][2]
+
+[1]: https://packaging.python.org/tutorials/packaging-projects/
+[2]: https://github.com/pypa/sampleproject
