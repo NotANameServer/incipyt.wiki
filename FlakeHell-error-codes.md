@@ -1,5 +1,3 @@
-# Enabled linter codes for incipyt
-
 - S101 | assert used
 - S102 | exec used
 - S103 | set bad file permissions
