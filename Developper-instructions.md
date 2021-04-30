@@ -47,6 +47,8 @@ python -m build --no-isolation
     "python.terminal.activateEnvInCurrentTerminal": true,
 }
 ```
+Also install pre-commit globally:
+`pipx install pre-commit`
 
 ### Commit your changes using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 ```git commit <EOF
