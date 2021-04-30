@@ -5,9 +5,19 @@ cd incipyt
 ```
 
 ### Setup virtual environment and incipyt package
+#### Linux
 ```bash
 python -m venv .env
 source .env/bin/activate
+python -m pip install --upgrade pip flit
+python -m flit install --pth-file --deps develop
+```
+
+#### Windows
+```powershell
+py -m venv .env
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+.\venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip flit
 python -m flit install --pth-file --deps develop
 ```
