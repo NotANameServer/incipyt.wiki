@@ -28,6 +28,7 @@ python -m flakehell lint incipyt
 ```json
 {
     "git.allowForcePush": true,
+    "git.confirmForcePush": false,
     "python.analysis.completeFunctionParens": true,
     "python.autoComplete.addBrackets": true,
     "python.disableInstallationCheck": true,
