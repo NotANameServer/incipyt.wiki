@@ -27,6 +27,7 @@ python -m flakehell lint incipyt
 ### VSCode recommended : .vscode/settings.json
 ```json
 {
+    "git.allowForcePush": true,
     "python.analysis.completeFunctionParens": true,
     "python.autoComplete.addBrackets": true,
     "python.disableInstallationCheck": true,
