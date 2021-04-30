@@ -45,7 +45,6 @@ python -m build --no-isolation
     "git.allowForcePush": true,
     "git.confirmForcePush": false,
     "python.disableInstallationCheck": true,
-    "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
     "python.formatting.blackPath": ".env/bin/black",
     "python.formatting.provider": "black",
