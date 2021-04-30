@@ -44,8 +44,6 @@ python -m build --no-isolation
 {
     "git.allowForcePush": true,
     "git.confirmForcePush": false,
-    "python.analysis.completeFunctionParens": true,
-    "python.autoComplete.addBrackets": true,
     "python.disableInstallationCheck": true,
     "editor.formatOnPaste": true,
     "editor.formatOnSave": true,
