@@ -24,6 +24,11 @@ python -m black incipyt
 python -m flakehell lint incipyt
 ```
 
+### Build
+```bash
+python -m build --no-isolation
+```
+
 ### VSCode recommended : .vscode/settings.json
 ```json
 {
