@@ -1,3 +1,5 @@
+## Setup
+
 ### Clone
 ```bash
 git clone https://github.com/NotANameServer/incipyt
@@ -16,30 +18,22 @@ python -m flit install --pth-file --deps develop
 #### Windows
 ```powershell
 py -m venv .env
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-.\venv\Scripts\Activate.ps1
+.\.env\Scripts\activate
 python -m pip install --upgrade pip flit
 python -m flit install --pth-file --deps develop
+```
+*Note:* To activate virtual environments in Windows PowerShell, script execution has to be enabled on your system. You can enable it with:
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
 ### Setup pre-commit for formatter and linter
 ```bash
 pre-commit install --install-hooks --overwrite
 ```
-You can test pre-commit with `pre-commit run --all-files`
+You can test pre-commit with `pre-commit run --all-files`.
 
-### Run formatter and linter on all project files
-```bash
-python -m black incipyt
-python -m flakehell lint incipyt
-```
-
-### Build
-```bash
-python -m build --no-isolation
-```
-
-### VSCode recommended : .vscode/settings.json
+### Optional: recommended `.vscode/settings.json` for Visual Studio Code 
 ```json
 {
     "git.allowForcePush": true,
@@ -54,8 +48,22 @@ python -m build --no-isolation
     "python.terminal.activateEnvInCurrentTerminal": true,
 }
 ```
-Also install pre-commit globally:
-`pipx install pre-commit`
+Also install pre-commit globally (`pipx install pre-commit`).
+
+## Check & build
+
+### Run formatter and linter on all project files
+```bash
+python -m black incipyt
+python -m flakehell lint incipyt
+```
+
+### Build
+```bash
+python -m build --no-isolation
+```
+
+## Contributing
 
 ### Commit your changes using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 ```git commit <EOF
