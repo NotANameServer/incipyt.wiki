@@ -147,7 +147,7 @@ dev = pytest
 
 ### Developer mode
 ```bash
-pip install --editable
+pip install --editable .
 ```
 REQUIRE setup.py
 ```python
