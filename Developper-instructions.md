@@ -36,16 +36,21 @@ You can test pre-commit with `pre-commit run --all-files`.
 ### Optional: recommended `.vscode/settings.json` for Visual Studio Code 
 ```json
 {
+    "editor.formatOnSave": true,
     "git.allowForcePush": true,
     "git.confirmForcePush": false,
     "python.disableInstallationCheck": true,
-    "editor.formatOnSave": true,
     "python.formatting.blackPath": ".env/bin/black",
     "python.formatting.provider": "black",
     "python.linting.flake8CategorySeverity.W": "Error",
     "python.linting.flake8Enabled": true,
     "python.linting.flake8Path": ".env/bin/flake8helled",
     "python.terminal.activateEnvInCurrentTerminal": true,
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestPath": ".env/bin/pytest",
 }
 ```
 Also install pre-commit globally (`pipx install pre-commit`).
