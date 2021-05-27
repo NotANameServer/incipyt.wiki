@@ -47,7 +47,9 @@ You can test pre-commit with `pre-commit run --all-files`.
     "python.linting.flake8Path": ".env/bin/flake8helled",
     "python.terminal.activateEnvInCurrentTerminal": true,
     "python.testing.pytestArgs": [
-        "tests"
+        "tests",
+        "--cov=incipyt",
+        "--cov-report=xml",
     ],
     "python.testing.pytestEnabled": true,
     "python.testing.pytestPath": ".env/bin/pytest",
