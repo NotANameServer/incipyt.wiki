@@ -44,7 +44,7 @@ You can test pre-commit with `pre-commit run --all-files`.
     "python.formatting.provider": "black",
     "python.linting.flake8CategorySeverity.W": "Error",
     "python.linting.flake8Enabled": true,
-    "python.linting.flake8Path": ".env/bin/flake8helled",
+    "python.linting.flake8Path": ".env/bin/flake8heavened",
     "python.terminal.activateEnvInCurrentTerminal": true,
     "python.testing.pytestArgs": [
         "tests",
@@ -62,7 +62,7 @@ Also install pre-commit globally (`pipx install pre-commit`).
 ### Run formatter and linter on all project files
 ```bash
 python -m black incipyt
-python -m flakehell lint incipyt
+python -m flakeheaven lint incipyt
 ```
 
 ### Build
