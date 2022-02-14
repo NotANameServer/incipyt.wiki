@@ -32,6 +32,7 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 pre-commit install --install-hooks --overwrite
 ```
 You can test pre-commit with `pre-commit run --all-files`.
+Also install pre-commit globally (`pipx install pre-commit`).
 
 ### Optional: recommended `.vscode/settings.json` for Visual Studio Code 
 ```json
@@ -55,7 +56,23 @@ You can test pre-commit with `pre-commit run --all-files`.
     "python.testing.pytestPath": ".env/bin/pytest",
 }
 ```
-Also install pre-commit globally (`pipx install pre-commit`).
+
+### Optional: recommended `.vscode/launch.json` for Visual Studio Code 
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Tests",
+            "type": "python",
+            "request": "test",
+            "env": {
+                "PYTEST_ADDOPTS": "--no-cov"
+            }
+        }
+    ]
+}
+```
 
 ## Check & build
 
