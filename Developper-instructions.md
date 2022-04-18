@@ -79,6 +79,10 @@ Also install pre-commit globally (`pipx install pre-commit`).
 
 ### Run tests
 ```bash
+# With coverage
+python -m pytest -vv --cov=incipyt --cov-report=xml tests
+
+# Without coverage
 python -m pytest -vv tests
 ```
 
