@@ -49,6 +49,7 @@ Also install pre-commit globally (`pipx install pre-commit`).
     "python.terminal.activateEnvInCurrentTerminal": true,
     "python.testing.pytestArgs": [
         "tests",
+        "-vv",
         "--cov=incipyt",
         "--cov-report=xml",
     ],
@@ -75,6 +76,11 @@ Also install pre-commit globally (`pipx install pre-commit`).
 ```
 
 ## Check & build
+
+### Run tests
+```bash
+python -m pytest -vv tests
+```
 
 ### Run formatter and linter on all project files
 ```bash
