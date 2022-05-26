@@ -1,6 +1,5 @@
 ## Enable
 
-- S101 | assert used
 - S102 | exec used
 - S103 | set bad file permissions
 - S104 | hardcoded bind all interfaces
@@ -38,7 +37,6 @@
 - S401 | A telnet-related module is being imported.  Telnet is considered insecure. Use SSH or some other encrypted protocol.
 - S402 | A FTP-related module is being imported.  FTP is considered insecure. Use SSH/SFTP/SCP or some other encrypted protocol.
 - S403 | Consider possible security implications associated with {name} module.
-- S404 | Consider possible security implications associated with {name} module.
 - S405 | Using {name} to parse untrusted XML data is known to be vulnerable to XML attacks. Replace {name} with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
 - S406 | Using {name} to parse untrusted XML data is known to be vulnerable to XML attacks. Replace {name} with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
 - S407 | Using {name} to parse untrusted XML data is known to be vulnerable to XML attacks. Replace {name} with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.
@@ -57,11 +55,9 @@
 - S507 | ssh no host key verification
 - S601 | paramiko calls
 - S602 | subprocess popen with shell equals true
-- S603 | subprocess without shell equals true
 - S604 | any other function with shell equals true
 - S605 | start process with a shell
 - S606 | start process with no shell
-- S607 | start process with partial path
 - S608 | hardcoded sql expressions
 - S609 | linux commands wildcard injection
 - S610 | django extra used
@@ -119,9 +115,7 @@
 - D102 | Missing docstring in public method
 - D103 | Missing docstring in public function
 - D104 | Missing docstring in public package
-- D105 | Missing docstring in magic method
 - D106 | Missing docstring in public nested class
-- D107 | Missing docstring in __init__
 - D200 | One-line docstring should fit on one line with quotes
 - D201 | No blank lines allowed before function docstring
 - D202 | No blank lines allowed after function docstring
@@ -196,7 +190,6 @@
 - SIM300 | Use '{right} == {left}' instead of '{left} == {right}' (Yoda-conditions)
 - FS001 | '%' operator used
 - FS002 | '.format' used
-- FS003 | f-string missing prefix
 - N801 | class name '{name}' should use CapWords convention
 - N802 | function name '{name}' should be lowercase
 - N803 | argument name '{name}' should be lowercase
@@ -326,5 +319,12 @@
 
 ## Disable
 
+- S101 | assert used
+- S404 | Consider possible security implications associated with {name} module.
+- S603 | subprocess without shell equals true
+- S607 | start process with partial path
+- D105 | Missing docstring in magic method
+- D107 | Missing docstring in __init__
+- FS003 | f-string missing prefix
 - E501 | line too long (%d > %d characters)
 - W503 | line break before binary operator
