@@ -10,6 +10,7 @@
     * [twine](https://twine.readthedocs.io/en/latest/)
     * [setuptools](https://setuptools.readthedocs.io/en/latest/index.html)
     * [flit](https://flit.readthedocs.io/en/latest/)
+    * [hatch](https://hatch.pypa.io/latest/)
 * Dependencies:
     * [Poetry](https://python-poetry.org/)
     * [Pipenv: Python Development Workflow for Humans](https://pipenv.pypa.io/en/latest/#)
@@ -86,6 +87,10 @@
     * [Pipenv: Python Development Workflow for Humans](https://github.com/pypa/pipenv)
     ```shell
     pipenv install
+    ```
+    * [Hatch](https://hatch.pypa.io/latest/)
+    ```shell
+    hatch env create
     ```
 * Dependencies management:
     * [Poetry](https://python-poetry.org/)
@@ -306,6 +311,11 @@
         pip install flit
         cat pyproject.toml
         ```
+        * [Hatch](https://hatch.pypa.io/latest/)
+        ```shell
+        pip install hatch
+        cat pyproject.toml
+        ```
     * Deployment
         * [twine](https://twine.readthedocs.io/en/latest/)
         ```shell
@@ -318,5 +328,10 @@
         * [flit](https://flit.readthedocs.io/en/latest/)
         ```shell
         pip install flit
+        cat pyproject.toml
+        ```
+        * [Hatch](https://hatch.pypa.io/latest/)
+        ```shell
+        pip install hatch
         cat pyproject.toml
         ```
