@@ -11,16 +11,14 @@ cd incipyt
 ```bash
 python -m venv --upgrade-deps .env
 source .env/bin/activate
-python -m pip install --upgrade flit
-python -m flit install --pth-file --deps develop
+python -m pip install -e ".[test]"
 ```
 
 #### Windows
 ```powershell
 py -m venv --upgrade-deps .env
 .\.env\Scripts\activate
-python -m pip install --upgrade flit
-python -m flit install --pth-file --deps develop
+python -m pip install -e ".[test]"
 ```
 *Note:* To activate virtual environments in Windows PowerShell, script execution has to be enabled on your system. You can enable it with:
 ```powershell
